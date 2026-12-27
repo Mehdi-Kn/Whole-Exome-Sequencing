@@ -1,8 +1,27 @@
 # Whole-Exome-Sequencing Pipeline
 
-Welcome to my **Whole Exome Sequencing (WES) Pipeline**! 
-- This pipeline is designed to take you from raw exome sequencing data all the way to meaningful variant discovery.
-- It is streamlined, easy to use, and follows best practices (e.g., GATK guidelines) for high-quality, reproducible results.
+## How much of the target reaches 20×?
+
+Two synthetic exome summaries have the same mean depth. Each row counts target bases at one exact depth, including positions with zero observations.
+
+![How much of the target reaches 20×?](results/figures/breadth.png)
+
+**Read the figure.** Both profiles average 30×. The even profile covers all 1,000 bases at 20× or more. The uneven profile covers 750. High depth at some positions conceals gaps elsewhere. This toy cutoff is a teaching choice and cannot establish callability or diagnostic sensitivity.
+
+**Try it.** Raise the threshold to 40×. Which profile now has the larger covered fraction? Explain why the answer reverses.
+
+Run the example with base R 4.5 from the repository root. No network access is required.
+
+```bash
+Rscript --vanilla pipeline/example.R
+Rscript --vanilla tests/example.R
+```
+
+[Example data](data/example/) · [Result table](results/tables/breadth.tsv) · [Code](pipeline/example.R) · [Checks](tests/example.R)
+
+The automated checks cover this example only. The original workflow below has separate dependencies and has not been run end to end.
+
+This repository contains a shell workflow outline and a separate coverage example. The workflow requires raw inputs, a compatible reference and external software. The example checks summary arithmetic only.
 
 ## Table of Contents
 1. [Biological Overview](#biological-overview)  
