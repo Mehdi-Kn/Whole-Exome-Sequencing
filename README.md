@@ -1,37 +1,15 @@
 # Whole-Exome-Sequencing Pipeline
 
-## Pediatric rare disease · Diagnostic yield of exome sequencing
+## Worked examples
 
-61 of 144 children received a molecular diagnosis. Yield was 36/70 for trio exomes and 25/74 for singleton exomes, a difference of 17.6 percentage points (95% interval 1.5 to 32.6). Families were observed in routine care, so the comparison cannot isolate the effect of test choice.
+| Example | Starting data | Results |
+|---|---|---|
+| [Pediatric exome yield](examples/pediatric-exomes/README.md) | Published diagnoses in 144 children | [Figure guide](examples/pediatric-exomes/results/README.md) · [Tables](examples/pediatric-exomes/results/tables/) |
+| [Exome coverage](examples/simulated-coverage/README.md) | Two simulated depth profiles | [Plot](examples/simulated-coverage/results/figures/breadth.png) · [Table](examples/simulated-coverage/results/tables/breadth.tsv) |
 
-[Study walkthrough and reproduction instructions](medical/README.md) · [Data](medical/data/) · [Results](medical/results/tables/)
+[Browse both examples](examples/) · [Medical genomics course](https://mehdi-kn.github.io/genomicslab/website/medical.html)
 
-![What counts as a diagnosis?](medical/results/figures/yield.png)
-
----
-
-## Additional teaching material
-
-## How much of the target reaches 20×?
-
-Two synthetic exome summaries have the same mean depth. Each row counts target bases at one exact depth, including positions with zero observations.
-
-![How much of the target reaches 20×?](results/figures/breadth.png)
-
-**Read the figure.** Both profiles average 30×. The even profile covers all 1,000 bases at 20× or more. The uneven profile covers 750. High depth at some positions conceals gaps elsewhere. This toy cutoff is a teaching choice and cannot establish callability or diagnostic sensitivity.
-
-**Try it.** Raise the threshold to 40×. Which profile now has the larger covered fraction? Explain why the answer reverses.
-
-Run the example with base R 4.5 from the repository root. No network access is required.
-
-```bash
-Rscript --vanilla pipeline/example.R
-Rscript --vanilla tests/example.R
-```
-
-[Example data](data/example/) · [Result table](results/tables/breadth.tsv) · [Code](pipeline/example.R) · [Checks](tests/example.R)
-
-The automated checks cover this example only. The original workflow below has separate dependencies and has not been run end to end.
+The automated checks cover both examples. The original workflow below has separate requirements and has not been validated end to end here.
 
 This repository contains a shell workflow outline and a separate coverage example. The workflow requires raw inputs, a compatible reference and external software. The example checks summary arithmetic only.
 

@@ -1,5 +1,5 @@
 source("pipeline/example.R")
-d <- read.delim("data/example/input.tsv")
+d <- read.delim("data/input.tsv")
 x <- calculate(d)
 stopifnot(file.size("results/figures/breadth.png") > 5000)
 stopifnot(all(x$mean_depth == 30), all(x$percent[x$threshold == 20] == c(100,75)),
