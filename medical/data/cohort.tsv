@@ -1,0 +1,14 @@
+axis	subgroup	total	diagnosed	published_pct
+Sex	Male	85	34	40
+Sex	Female	59	27	45.76
+Age	≤ 5 y	100	48	48
+Age	> 5 y	44	13	29.55
+Assay	Singleton-WES	74	25	33.78
+Assay	Trio-WES	70	36	51.43
+Symptom	Global developmental delay	46	31	67.39
+Symptom	Intellectual disability	44	28	63.64
+Symptom	Abnormal metabolism	26	7	26.92
+Symptom	Dysmorphic facial features	25	9	36
+Symptom	Seizures	24	12	50
+Symptom	Muscular hypotonia	23	7	30.43
+Symptom	Autistic behavior	19	8	42.11
