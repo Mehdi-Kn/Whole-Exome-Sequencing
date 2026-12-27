@@ -1,5 +1,17 @@
 # Whole-Exome-Sequencing Pipeline
 
+## Pediatric rare disease · Diagnostic yield of exome sequencing
+
+61 of 144 children received a molecular diagnosis. Yield was 36/70 for trio exomes and 25/74 for singleton exomes, a difference of 17.6 percentage points (95% interval 1.5 to 32.6). Families were observed in routine care, so the comparison cannot isolate the effect of test choice.
+
+[Study walkthrough and reproduction instructions](medical/README.md) · [Data](medical/data/) · [Results](medical/results/tables/)
+
+![What counts as a diagnosis?](medical/results/figures/yield.png)
+
+---
+
+## Additional teaching material
+
 ## How much of the target reaches 20×?
 
 Two synthetic exome summaries have the same mean depth. Each row counts target bases at one exact depth, including positions with zero observations.
