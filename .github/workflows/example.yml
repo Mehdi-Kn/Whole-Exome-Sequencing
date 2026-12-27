@@ -1,0 +1,19 @@
+name: Reproduce the worked example
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.5.1'
+      - run: Rscript --vanilla pipeline/example.R
+      - run: Rscript --vanilla tests/example.R
+      - run: git diff --exit-code -- results/tables

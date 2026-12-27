@@ -1,0 +1,1 @@
+All counts are invented. For each profile, multiply depth by base count, sum and divide by 1,000. For breadth, divide the number of bases meeting the indicated threshold by all 1,000 bases. No sequencing reads or clinical records are used.
