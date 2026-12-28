@@ -9,6 +9,9 @@ permissions:
 jobs:
   reproduce:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: examples/simulated-coverage
     steps:
       - uses: actions/checkout@v5
       - uses: r-lib/actions/setup-r@v2

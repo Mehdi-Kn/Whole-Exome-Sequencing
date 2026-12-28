@@ -11,7 +11,7 @@ calculate <- function(d) {
 }
 
 main <- function() {
-    d <- read.delim("data/example/input.tsv", stringsAsFactors = FALSE)
+    d <- read.delim("data/input.tsv", stringsAsFactors = FALSE)
     out <- calculate(d)
     for (folder in c("results/tables", "results/figures"))
         dir.create(folder, recursive = TRUE, showWarnings = FALSE)
